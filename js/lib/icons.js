@@ -1,0 +1,102 @@
+/* آیکون‌ها — خطی، ۲۴×۲۴ */
+
+const P = {
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  minus: '<path d="M5 12h14"/>',
+  x: '<path d="M6 6l12 12M18 6L6 18"/>',
+  check: '<path d="M4.5 12.6l5 5L19.5 7"/>',
+  chevronDown: '<path d="M6 9.5l6 6 6-6"/>',
+  chevronUp: '<path d="M6 14.5l6-6 6 6"/>',
+  chevronRight: '<path d="M9.5 6l6 6-6 6"/>',
+  chevronLeft: '<path d="M14.5 6l-6 6 6 6"/>',
+  arrowRight: '<path d="M4.5 12h15M13.5 6l6 6-6 6"/>',
+  arrowLeft: '<path d="M19.5 12h-15M10.5 6l-6 6 6 6"/>',
+  arrowUpRight: '<path d="M7 17L17 7M9.5 7H17v7.5"/>',
+  search: '<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.3 15.3L21 21"/>',
+  dotsH: '<circle cx="5" cy="12" r="1.55"/><circle cx="12" cy="12" r="1.55"/><circle cx="19" cy="12" r="1.55"/>',
+  grip: '<circle cx="9" cy="6" r="1.35"/><circle cx="15" cy="6" r="1.35"/><circle cx="9" cy="12" r="1.35"/><circle cx="15" cy="12" r="1.35"/><circle cx="9" cy="18" r="1.35"/><circle cx="15" cy="18" r="1.35"/>',
+  trash: '<path d="M4 7h16M9.5 7V4.5h5V7M6.7 7l.9 12.4c0 .6.5 1.1 1.1 1.1h6.6c.6 0 1.1-.5 1.1-1.1L17.3 7"/><path d="M10.5 10.8v6M13.5 10.8v6"/>',
+  gear: '<circle cx="12" cy="12" r="3.2"/><path d="M12 3.4v2.3M12 18.3v2.3M4.7 7.8l2 1.1M17.3 15.1l2 1.1M4.7 16.2l2-1.1M17.3 8.9l2-1.1"/>',
+  sun: '<circle cx="12" cy="12" r="4"/><path d="M12 2.6v2M12 19.4v2M2.6 12h2M19.4 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M18.7 5.3l-1.4 1.4M6.7 17.3l-1.4 1.4"/>',
+  moon: '<path d="M20 14.7A8.7 8.7 0 1 1 9.3 4a6.9 6.9 0 0 0 10.7 10.7z"/>',
+  panel: '<rect x="3" y="4.5" width="18" height="15" rx="2.6"/><path d="M9.6 4.5v15"/>',
+  page: '<path d="M6.6 3.5h6.9l4.4 4.4v12.6H6.6z"/><path d="M13.2 3.7v4.4h4.4"/>',
+  db: '<ellipse cx="12" cy="6.2" rx="7.4" ry="2.7"/><path d="M4.6 6.2v11.6c0 1.5 3.3 2.7 7.4 2.7s7.4-1.2 7.4-2.7V6.2"/><path d="M4.6 12c0 1.5 3.3 2.7 7.4 2.7s7.4-1.2 7.4-2.7"/>',
+  calendar: '<rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 9.6h17M8 3v4M16 3v4"/>',
+  star: '<path d="M12 3.6l2.6 5.4 5.9.8-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.2 5.9-.8z"/>',
+  home: '<path d="M4 11.3L12 4.3l8 7v8.2H4z"/><path d="M9.6 19.5v-5h4.8v5"/>',
+  filter: '<path d="M4 5.3h16l-6.2 7.6v5.3l-3.6 1.8v-7.1z"/>',
+  sort: '<path d="M7 4.2v15.4M3.6 8L7 4.6 10.4 8"/><path d="M17 19.8V4.4M13.6 16.2L17 19.6l3.4-3.4"/>',
+  download: '<path d="M12 3.6v10.8M7.6 10.2L12 14.6l4.4-4.4"/><path d="M4 20.5h16"/>',
+  upload: '<path d="M12 14.6V3.8M7.6 8.2L12 3.8l4.4 4.4"/><path d="M4 20.5h16"/>',
+  copy: '<rect x="8.4" y="8.4" width="11.8" height="11.8" rx="2.3"/><path d="M15.6 8.4V6.3A2.3 2.3 0 0 0 13.3 4H6.3A2.3 2.3 0 0 0 4 6.3v7a2.3 2.3 0 0 0 2.3 2.3h2.1"/>',
+  link: '<path d="M9.6 14.4l4.8-4.8"/><path d="M11.2 7.4l1.6-1.6a3.7 3.7 0 0 1 5.2 5.2l-1.6 1.6"/><path d="M12.8 16.6l-1.6 1.6a3.7 3.7 0 0 1-5.2-5.2l1.6-1.6"/>',
+  text: '<path d="M5 6.6V5h14v1.6M12 5v14M9 19h6"/>',
+  hash: '<path d="M5.6 9.2h13M5.6 14.8h13M9.6 4l-2 16M16.4 4l-2 16"/>',
+  list: '<path d="M8.5 6h11.5M8.5 12h11.5M8.5 18h11.5"/><circle cx="4.6" cy="6" r="1.3"/><circle cx="4.6" cy="12" r="1.3"/><circle cx="4.6" cy="18" r="1.3"/>',
+  listNum: '<path d="M9.4 6h10.6M9.4 12h10.6M9.4 18h10.6"/><path d="M4.2 4.6h1.5V8"/><path d="M3.6 11.3c.2-.6.8-1 1.4-.9.8.1 1.2.9.8 1.6l-1.9 2.4h2.2"/><path d="M3.7 16.5c.5-.4 1.3-.4 1.7.1.4.5.2 1.1-.4 1.4.7.3.9 1 .5 1.5-.5.6-1.4.5-1.9 0"/>',
+  todo: '<rect x="4" y="4" width="16" height="16" rx="3.4"/><path d="M8.2 12.3l2.6 2.6 5.1-5.4"/>',
+  toggle: '<path d="M8.6 8l3.4 3.4L15.4 8"/><path d="M5 15h14"/>',
+  quote: '<path d="M9.2 6.6C6.8 7.7 5.4 9.8 5.4 12.4V17h4.8v-5H7.4c.1-1.6.8-2.8 2.1-3.6z"/><path d="M19 6.6c-2.4 1.1-3.8 3.2-3.8 5.8V17h4.8v-5h-2.8c.1-1.6.8-2.8 2.1-3.6z"/>',
+  code: '<path d="M9.2 7l-5 5 5 5M14.8 7l5 5-5 5"/>',
+  divider: '<path d="M4 12h16"/>',
+  image: '<rect x="3.6" y="4.6" width="16.8" height="14.8" rx="2.6"/><circle cx="9" cy="10" r="1.7"/><path d="M4.4 17l4.7-4.4 3.4 3 2.3-2.2 4.8 4.3"/>',
+  callout: '<circle cx="12" cy="12" r="8.4"/><path d="M12 11.2v5.2M12 7.9v.5"/>',
+  bullet: '<circle cx="12" cy="12" r="2.6" fill="currentColor" stroke="none"/>',
+  smile: '<circle cx="12" cy="12" r="8.4"/><path d="M8.6 14.2c.8 1.2 2 1.9 3.4 1.9s2.6-.7 3.4-1.9"/><circle cx="9.3" cy="9.7" r=".9" fill="currentColor" stroke="none"/><circle cx="14.7" cy="9.7" r=".9" fill="currentColor" stroke="none"/>',
+  clock: '<circle cx="12" cy="12" r="8.4"/><path d="M12 7.4V12l3.2 1.9"/>',
+  refresh: '<path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4.5V9h-4.5"/>',
+  rows: '<rect x="3.6" y="4.4" width="16.8" height="15.2" rx="2.4"/><path d="M3.6 9.6h16.8M3.6 14.6h16.8"/>',
+  columns: '<rect x="3.6" y="4.4" width="16.8" height="15.2" rx="2.4"/><path d="M9.6 4.4v15.2M14.4 4.4v15.2"/>',
+  external: '<path d="M13.5 4.5H20v6.5M20 4.5l-8.4 8.4"/><path d="M18 14v4.2a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4.2"/>',
+  eye: '<path d="M2.6 12S6 6.4 12 6.4 21.4 12 21.4 12 18 17.6 12 17.6 2.6 12 2.6 12z"/><circle cx="12" cy="12" r="2.6"/>',
+  eyeOff: '<path d="M4 4l16 16"/><path d="M9.9 5.2A8.9 8.9 0 0 1 12 5c6 0 9.4 7 9.4 7a17 17 0 0 1-3 3.7M6.4 7.3A16.6 16.6 0 0 0 2.6 12s3.4 7 9.4 7c1.4 0 2.6-.4 3.7-.9"/>',
+  palette: '<path d="M12 3.5a8.5 8.5 0 0 0 0 17c1.4 0 2-.9 2-1.9 0-1.3-1-1.6-1-2.7 0-1 .8-1.7 1.8-1.7h1.7c2.2 0 4-1.8 4-4 0-3.7-3.7-6.7-8.5-6.7z"/><circle cx="8" cy="9.4" r="1.1" fill="currentColor" stroke="none"/><circle cx="12" cy="7.4" r="1.1" fill="currentColor" stroke="none"/><circle cx="7.2" cy="13.6" r="1.1" fill="currentColor" stroke="none"/>',
+  cursor: '<path d="M5.5 4.5l13.8 7.2-6 1.4-2.6 5.8z"/>',
+  corner: '<path d="M6 4v8a4 4 0 0 0 4 4h8"/><path d="M14 12l4 4-4 4"/>',
+  lock: '<rect x="4.8" y="10.4" width="14.4" height="10" rx="2.4"/><path d="M8.2 10.2V7.8a3.8 3.8 0 0 1 7.6 0v2.4"/>',
+  wave: '<path d="M3 15c2-4 4-4 6 0s4 4 6 0 4-4 6 0"/>',
+  grid: '<rect x="3.6" y="3.6" width="7" height="7" rx="1.6"/><rect x="13.4" y="3.6" width="7" height="7" rx="1.6"/><rect x="3.6" y="13.4" width="7" height="7" rx="1.6"/><rect x="13.4" y="13.4" width="7" height="7" rx="1.6"/>',
+};
+
+const TEXT_ICONS = {
+  h1: '<text x="12" y="16.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor" stroke="none" font-family="Vazirmatn, sans-serif">H1</text>',
+  h2: '<text x="12" y="16.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor" stroke="none" font-family="Vazirmatn, sans-serif">H2</text>',
+  h3: '<text x="12" y="16.6" text-anchor="middle" font-size="11.5" font-weight="700" fill="currentColor" stroke="none" font-family="Vazirmatn, sans-serif">H3</text>',
+  fx: '<text x="12" y="16.5" text-anchor="middle" font-size="11" font-weight="600" fill="currentColor" stroke="none" font-family="JetBrains Mono, monospace">fx</text>',
+  Aa: '<text x="12" y="16.5" text-anchor="middle" font-size="11" font-weight="600" fill="currentColor" stroke="none" font-family="Vazirmatn, sans-serif">Aa</text>',
+};
+
+export function icon(name, size = 16, cls = '') {
+  const body = P[name] || TEXT_ICONS[name] || '';
+  const isText = !P[name] && TEXT_ICONS[name];
+  return `<svg class="ico ${cls}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"${isText ? ' ' : ''}>${body}</svg>`;
+}
+
+export const TYPE_ICONS = {
+  text: 'text',
+  number: 'hash',
+  select: 'chevronDown',
+  multi_select: 'list',
+  date: 'calendar',
+  checkbox: 'todo',
+  formula: 'fx',
+  url: 'link',
+};
+
+export const BLOCK_ICONS = {
+  paragraph: 'text',
+  heading1: 'h1',
+  heading2: 'h2',
+  heading3: 'h3',
+  bulleted: 'list',
+  numbered: 'listNum',
+  todo: 'todo',
+  toggle: 'toggle',
+  quote: 'quote',
+  callout: 'callout',
+  code: 'code',
+  divider: 'divider',
+  image: 'image',
+  page: 'page',
+};
